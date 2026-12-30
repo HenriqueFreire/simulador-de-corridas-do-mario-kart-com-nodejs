@@ -1,0 +1,17 @@
+{
+  "name": "simulador-de-corridas-do-mario-kart-com-nodejs",
+  "version": "1.0.0",
+  "description": "Simulador de corridas inspirado em Mario Kart executado no terminal com Node.js",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "mario-kart",
+    "dio"
+  ],
+  "author": "",
+  "license": "ISC"
+}
