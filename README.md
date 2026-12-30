@@ -17,9 +17,19 @@ Desafio de projeto da formação **Node.js Fundamentals (DIO)**: simulador de co
 | Luigi | <img src="./assets/luigi.gif" alt="Luigi" width="56" height="56"> | 3 | 4 | 4 |
 | Donkey Kong | <img src="./assets/dk.gif" alt="Donkey Kong" width="56" height="56"> | 2 | 2 | 5 |
 
+## Regras e mecânicas
+
+- **Jogadores:** dois personagens disputam a corrida (um objeto para cada jogador).
+- **Pista:** 5 rodadas com um bloco sorteado aleatoriamente a cada rodada:
+  - **Reta:** dado de 6 lados + `Velocidade` — quem vencer ganha 1 ponto.
+  - **Curva:** dado de 6 lados + `Manobrabilidade` — quem vencer ganha 1 ponto.
+  - **Confronto:** dado de 6 lados + `Poder` — quem perder perde 1 ponto.
+- **Pontuação:** nenhum jogador pode ficar com pontuação negativa (mínimo `0`).
+- **Vitória:** ao final das 5 rodadas, vence quem acumulou mais pontos.
+
 ## Funcionalidades
 
-- Em construção aula a aula (lógica de corrida, personagens, atributos, rodadas, blocos de pista e pontuação no terminal).
+- Em construção aula a aula.
 
 ## Estrutura
 
