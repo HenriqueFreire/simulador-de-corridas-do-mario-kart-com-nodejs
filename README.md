@@ -29,7 +29,13 @@ Desafio de projeto da formação **Node.js Fundamentals (DIO)**: simulador de co
 
 ## Funcionalidades
 
-- Em construção aula a aula.
+- Dois personagens disputam uma corrida aleatória de **5 rodadas** no terminal.
+- A cada rodada, um bloco de pista é sorteado (`RETA`, `CURVA` ou `CONFRONTO`).
+- Rolagem de dado de 6 lados (`async function rollDice`) somada ao atributo correspondente:
+  - `RETA` → `VELOCIDADE` (+1 ponto para quem vencer)
+  - `CURVA` → `MANOBRABILIDADE` (+1 ponto para quem vencer)
+  - `CONFRONTO` → `PODER` (-1 ponto para quem perder, respeitando o mínimo de `0` ponto)
+- Exibição detalhada de cada rodada e declaração automática do vencedor (ou empate) ao final.
 
 ## Estrutura
 
